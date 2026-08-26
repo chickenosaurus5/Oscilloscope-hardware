@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)ft4222\0.9.82\build\FT4222.targets" Condition="Exists('$(NuGetPackageRoot)ft4222\0.9.82\build\FT4222.targets')" />
+  </ImportGroup>
+</Project>

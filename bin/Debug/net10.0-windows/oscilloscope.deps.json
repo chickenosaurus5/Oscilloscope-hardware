@@ -1,0 +1,45 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "oscilloscope/1.0.0": {
+        "dependencies": {
+          "FT4222": "0.9.82"
+        },
+        "runtime": {
+          "oscilloscope.dll": {}
+        }
+      },
+      "FT4222/0.9.82": {
+        "runtime": {
+          "lib/net10.0/FT4222.dll": {
+            "assemblyVersion": "0.9.82.0",
+            "fileVersion": "0.9.82.0"
+          },
+          "lib/net10.0/FTD2XX_NET.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "oscilloscope/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FT4222/0.9.82": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yoXDVtUlnz7JxEW7YbFaeNc5SiH+qfYvYcx2D+qzyIRzmtmQ8XDOwTXSzitjB1Rk0AUg0QJlA7CDqO/7S2JSiQ==",
+      "path": "ft4222/0.9.82",
+      "hashPath": "ft4222.0.9.82.nupkg.sha512"
+    }
+  }
+}

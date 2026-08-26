@@ -1,0 +1,54 @@
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.exe
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.deps.json
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.runtimeconfig.json
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.dll
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.pdb
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\plottingUsrContr.g.cs
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope_MarkupCompile.cache
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope_MarkupCompile.lref
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\plottingUsrContr.baml
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.g.resources
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.AssemblyInfoInputs.cache
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.AssemblyInfo.cs
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.csproj.CoreCompileInputs.cache
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.dll
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\refint\oscilloscope.dll
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.pdb
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.genruntimeconfig.cache
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\ref\oscilloscope.dll
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\SignalParameters.g.cs
+C:\Users\David\Desktop\programing stuff\cSharp\oscilloscope\obj\Debug\net10.0-windows\SignalParameters.baml
+C:\Users\MCT\Desktop\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.exe
+C:\Users\MCT\Desktop\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.deps.json
+C:\Users\MCT\Desktop\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.runtimeconfig.json
+C:\Users\MCT\Desktop\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.dll
+C:\Users\MCT\Desktop\oscilloscope\bin\Debug\net10.0-windows\oscilloscope.pdb
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\plottingUsrContr.g.cs
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\SignalParameters.g.cs
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope_MarkupCompile.cache
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope_MarkupCompile.lref
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\plottingUsrContr.baml
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\SignalParameters.baml
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.g.resources
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.AssemblyInfoInputs.cache
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.AssemblyInfo.cs
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.csproj.CoreCompileInputs.cache
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.dll
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\refint\oscilloscope.dll
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.pdb
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.genruntimeconfig.cache
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\ref\oscilloscope.dll
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscilloscope.csproj.AssemblyReference.cache
+C:\Users\MCT\Desktop\oscilloscope\bin\Debug\net10.0-windows\FT4222.dll
+C:\Users\MCT\Desktop\oscilloscope\bin\Debug\net10.0-windows\FTD2XX_NET.dll
+C:\Users\MCT\Desktop\oscilloscope\obj\Debug\net10.0-windows\oscillos.67B4F643.Up2Date

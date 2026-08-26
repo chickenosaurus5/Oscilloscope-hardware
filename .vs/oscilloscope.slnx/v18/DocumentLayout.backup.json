@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MCT\\Desktop\\oscilloscope\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\hardwaresampler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:hardwaresampler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\plottingusrcontr.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:plottingusrcontr.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\simusampler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:simusampler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\isamplerinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:isamplerinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\signalparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:signalparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\mct\\desktop\\oscilloscope\\signalparameters.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:signalparameters.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\ViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel.cs",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\ViewModel.cs",
+              "RelativeToolTip": "ViewModel.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAuwEcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:20:15.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T07:09:38.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "plottingUsrContr.xaml",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\plottingUsrContr.xaml",
+              "RelativeDocumentMoniker": "plottingUsrContr.xaml",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\plottingUsrContr.xaml",
+              "RelativeToolTip": "plottingUsrContr.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T07:38:01.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HardwareSampler.cs",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\HardwareSampler.cs",
+              "RelativeDocumentMoniker": "HardwareSampler.cs",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\HardwareSampler.cs",
+              "RelativeToolTip": "HardwareSampler.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T07:41:59.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T07:09:39.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SimuSampler.cs",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\SimuSampler.cs",
+              "RelativeDocumentMoniker": "SimuSampler.cs",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\SimuSampler.cs",
+              "RelativeToolTip": "SimuSampler.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:30:36.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SignalParameters.cs",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\SignalParameters.cs",
+              "RelativeDocumentMoniker": "SignalParameters.cs",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\SignalParameters.cs",
+              "RelativeToolTip": "SignalParameters.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T20:21:06.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISamplerInterface.cs",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\ISamplerInterface.cs",
+              "RelativeDocumentMoniker": "ISamplerInterface.cs",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\ISamplerInterface.cs",
+              "RelativeToolTip": "ISamplerInterface.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T07:21:09.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SignalParameters.xaml",
+              "DocumentMoniker": "C:\\Users\\MCT\\Desktop\\oscilloscope\\SignalParameters.xaml",
+              "RelativeDocumentMoniker": "SignalParameters.xaml",
+              "ToolTip": "C:\\Users\\MCT\\Desktop\\oscilloscope\\SignalParameters.xaml",
+              "RelativeToolTip": "SignalParameters.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T20:23:58.533Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

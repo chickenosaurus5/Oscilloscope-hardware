@@ -1,0 +1,23 @@
+﻿<Window x:Class="oscilloscope.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:oscilloscope"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <local:plottingUsrContr HorizontalAlignment="Left" Margin="23,10,0,0" VerticalAlignment="Top"/>
+
+        <Button Command="{Binding Start}" Content="Start" HorizontalAlignment="Left" Margin="676,10,0,0" VerticalAlignment="Top" Height="49" Width="95"/>
+        <Button Command="{Binding Stop}" Content="Stop" HorizontalAlignment="Left" Margin="676,64,0,0" VerticalAlignment="Top" Height="49" Width="95"/>
+        <ComboBox ItemsSource="{Binding Source={local:EnumBindingSource {x:Type local:ChannelMode}}}" 
+                  SelectedItem="{Binding ChangeMode}" HorizontalAlignment="Left" Margin="217,308,0,0" VerticalAlignment="Top" Width="120"/>
+        <Button Command="{Binding TriggState}" Content="{Binding ChangeTrigLable}" HorizontalAlignment="Left" Margin="67,299,0,0" VerticalAlignment="Top" Height="49" Width="95"/>
+        <Slider Value="{Binding ChangeVdiv}" HorizontalAlignment="Left" Margin="67,266,0,0" VerticalAlignment="Top" Width="381" Maximum="10" Minimum="0.5"/>
+        <Label Content="{Binding ChangeDivLab}" FontSize="14" HorizontalAlignment="Left" Margin="481,261,0,0" VerticalAlignment="Top" Width="72"/>
+        <local:SignalParameters DataContext="{Binding SignalParamA}" HorizontalAlignment="Left" Margin="660,118,0,0" VerticalAlignment="Top" Height="147" Width="127"/>
+        <local:SignalParameters DataContext="{Binding SignalParamB}" HorizontalAlignment="Left" Margin="660,270,0,0" VerticalAlignment="Top" Height="147" Width="127"/>
+
+    </Grid>
+</Window>
